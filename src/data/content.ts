@@ -38,13 +38,14 @@ export const projects: Project[] = [
       { value: "110+", label: "users" },
       { value: "150+", label: "applications" },
       { value: "65", label: "TA positions" },
-      { value: "50", label: "courses" },
+      { value: "50+", label: "courses" },
     ],
     bullets: [
       "Built the V2 interface for students, professors, and admins, plus the application and offer flow that limits each student to one TA role and auto-closes full courses.",
       "Added custom course questions, an in-app course editor, and an admin onboarding tracker with Excel export and reminder emails.",
+      "Now adding a staffing view and fixing an offer bug for the next hiring cycle.",
     ],
-    tags: ["Python", "Django", "PostgreSQL", "Google OAuth"],
+    tags: ["Python", "Django", "Google OAuth"],
     meta: [
       "Independent study advised by Prof. Maíra Marques Samary",
       "Team of 3",
@@ -119,10 +120,9 @@ export const experience: Job[] = [
     company: "Lourdes Center",
     companyUrl: "http://lourdescenter.org/",
     location: "Boston, MA",
-    dates: "Jan 2026 to May 2026",
+    dates: "Jan 2026 to Jul 2026",
     bullets: [
-      "Rebuilt the site for older visitors with larger text and simpler navigation, growing online customers.",
-      "Launched PayPal ordering with a JavaScript cart, now handling 75 to 125 orders weekly.",
+      "Rebuilt a nonprofit's 8-page site for older visitors and added a JavaScript cart with PayPal checkout, taking an estimated 75 to 125 requests a week.",
     ],
   },
   {
@@ -132,8 +132,7 @@ export const experience: Job[] = [
     location: "Chestnut Hill, MA",
     dates: "Aug 2023 to May 2026",
     bullets: [
-      "Managed software deployment and OS updates for 450+ devices across five campus libraries using Jamf and Altiris.",
-      "Monitored a 10,000+ ticket database in TeamDynamix, triaging requests and dispatching on-site support.",
+      "Resolved 240+ hardware, software, and network tickets at 98% same-day resolution and managed 450+ devices using Jamf and Altiris.",
     ],
   },
   {
@@ -144,17 +143,16 @@ export const experience: Job[] = [
     dates: "Jan 2024 to May 2025",
     bullets: [
       "Maintained a Django tool for searching campus firewall logs in OpenSearch.",
-      "Rewrote its query layer with the OpenSearch client, reducing injection risk and adding structured error handling.",
     ],
   },
   {
     role: "Equity Research Intern",
-    company: "Bizantine Capital Management",
+    company: "Bizantine Capital",
     companyUrl: "https://www.bizantine.capital/",
     location: "New York, NY",
     dates: "Jun 2024 to Aug 2024",
     bullets: [
-      "Built DCF and comparable company models for 15+ tech companies and forecasted ServiceNow revenue within 3% of reported results.",
+      "Built DCF models for ServiceNow and Ralph Lauren and forecasted ServiceNow revenue within 4% of reported results.",
     ],
   },
 ];

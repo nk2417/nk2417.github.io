@@ -3,35 +3,66 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0b0c" />
     <title>Contact — Hansung Noah Kang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="contact.html" aria-current="page">Contact</a></li>
-        </ul>
-      </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="index.html">Hansung (Noah) Kang</a>
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="work.html" class="nav-link">Work</a></li>
+            <li><a href="contact.html" class="nav-link is-active" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <h1>Contact</h1>
+    <main id="main" class="page">
+      <div class="shell">
+        <h1 class="page-title">Contact</h1>
+        <p class="lede">
+          Open to software engineering and IT roles in the NYC metro area.
+        </p>
 
-      <ul>
-        <li>
-          Email —
-          <a href="mailto:kang.noah04@gmail.com">kang.noah04@gmail.com</a>
-        </li>
-        <li>
-          GitHub — <a href="https://github.com/nk2417">github.com/nk2417</a>
-        </li>
-        <li>LinkedIn — <a href="https://www.linkedin.com/in/hansungkang/">LinkedIn</a></li>
-      </ul>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a class="ext" href="mailto:kang.noah04@gmail.com"
+              >kang.noah04@gmail.com</a
+            >
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a class="ext" href="https://github.com/nk2417">github.com/nk2417</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a class="ext" href="https://www.linkedin.com/in/hansungkang/"
+              >linkedin.com/in/hansungkang</a
+            >
+          </li>
+        </ul>
+      </div>
     </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <p>&copy; 2026 Hansung Kang</p>
+      </div>
+    </footer>
 
     <script src="script.js"></script>
   </body>

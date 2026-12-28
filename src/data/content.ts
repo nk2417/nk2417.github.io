@@ -1,9 +1,9 @@
 
 export const site = {
   name: "Hansung Noah Kang",
-  subtitle: "Computer Science graduate, NYC metro area.",
+  subtitle: "Computer Science graduate, NY metro area.",
   description:
-    "Hansung Noah Kang is a Computer Science graduate from Boston College, based in the NYC metro area and looking for software engineering roles.",
+    "Hansung Noah Kang is a Computer Science graduate from Boston College, based in the NY metro area and looking for software engineering roles.",
   year: 2026,
 };
 
@@ -41,9 +41,9 @@ export const projects: Project[] = [
       { value: "50+", label: "courses" },
     ],
     bullets: [
-      "Built the V2 interface for students, professors, and admins, plus the application and offer flow that limits each student to one TA role and auto-closes full courses.",
-      "Added custom course questions, an in-app course editor, and an admin onboarding tracker with Excel export and reminder emails.",
-      "Now adding a staffing view and fixing an offer bug for the next hiring cycle.",
+      "Built the V2 interface for students, professors, and admins, including dashboards, redesigned pages, a structured apply form linked to student profiles, and the application and offer flow.",
+      "Added custom course questions for professors, an in-app course editor, and an admin onboarding tracker with Excel export.",
+      "Shipped Fall 2026 fixes: an admin/instructor role switcher, status filters, a staffing view, a fix for the schedule export leaving out full courses, and a fix for accepting an offer removing a student from their other courses. Now live in production for BC CS TA hiring.",
     ],
     tags: ["Python", "Django", "Google OAuth"],
     meta: [
@@ -53,7 +53,7 @@ export const projects: Project[] = [
     links: [
       {
         label: "GitHub",
-        href: "https://github.com/mairasamary/bc-tasystem-2024/tree/fall_2026_improvements",
+        href: "https://github.com/nk2417/bc-tasystem-2026",
       },
     ],
   },
@@ -160,7 +160,7 @@ export const experience: Job[] = [
 export const about = {
   greeting: "Hi, I'm Noah.",
   paragraphs: [
-    "Computer Science graduate from Boston College's Morrissey College of Arts and Sciences, with a B.A. in Computer Science and a minor in Finance. Based in the NYC metro area, and currently looking for software engineering roles.",
+    "Computer Science graduate from Boston College's Morrissey College of Arts and Sciences, with a B.A. in Computer Science and a minor in Finance. Based in the NY metro area, and currently looking for software engineering roles.",
     "Outside of work I'm on the golf course, in the gym, or out on a run. Away from that, I'm always looking for new R&B to listen to.",
   ],
   headshotAlt: "Portrait of Hansung Noah Kang",
